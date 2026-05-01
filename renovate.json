@@ -2,7 +2,7 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": [
 		"config:best-practices",
-		"github>renovatebot/.github"
+		"github>oapi-codegen/renovate-config"
 	],
 	"env": {
 		"NOT_SECRET": "npm_..."

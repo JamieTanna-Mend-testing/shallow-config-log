@@ -10,7 +10,7 @@ let config = {
 	prConcurrentLimit: 100,
 	prHourlyLimit: 1000,
 
-	gitPrivateKey: './renovate-private-key.asc',
+	privateKeyPath: './renovate-private-key.asc',
 	allowedEnv: ['/.*/'],
 	env: {
 		'ANOTHER_NOT_SECRET': 'eyJ...',
