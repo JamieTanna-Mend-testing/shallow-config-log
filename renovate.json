@@ -1,0 +1,14 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": [
+		"config:best-practices",
+		"github>renovatebot/.github"
+	],
+	"env": {
+		"NOT_SECRET": "npm_..."
+	},
+	"encrypted": {
+		"npmToken": "wcFMA1RJRi+P7GZLARAAjf2RdnTgazIC45YMVim08O/1N5TOmHU5i7APe4Hi7cfqztTU6kR9lo6LLU194xtUuuTow4MedDxF88VYI41N/p5O7jG1Z/vtJ5rfJvL0qzTu4YU86OnXAAv7Pt5PyuVBigoaH7ug+fTVvq21x5T+McOU1Ku/A6u/qwlGPH/08zS3LVdFC2HLue+g6XevpjRD4s9418NZ/FxIuX2op/goJr4VqHLV6kp7Gvo634Sdw9W03VYr5cZUrRaHjJ5JI3DmBPU2JQpO/wN/bwABsMknSj5a/nA1jkto9k2Y+xXYbsmRqllxUFULc2J5+1neHB2H2l0onQQtCjZemCJpDXg1/BEAcXg4Yf4j68z9ckco3EtjB8ETlDOFsaph6MrzdwUfrosW6PgVMsNr7VXLXtuvF342rXiZQBfIewd4ugInG/81PeNoogmy+bx49HoKaEdWh8NGhHIJ8zfiDNcZksMXJDybqfbXL1FpgxCfMbI3i+hY0u2FCjtMCcA5GBpKOKHDJt20l5iRNrfOVbnwV5Gu23LkgYRYGSVoQah0ZigMmE9lBVcXsxiyY9zFSz9dYi22EJlPjLRJQki0PcBBrkTtBqbMSPbgIShegf6XikxOFQdygGYZfauznjLeXZB6fQ3pHLAf9jxTZ9dkvRpTRAhDBmmsyb0pxw1NN5EF/VGrX9DScAHTFQysOOwvv3LQ7JavjqcHIRwC+tUKcSGvDv/PkKz3bU4dl8KRfxXg4WfYVliIVFeh+avTXpOyl3WiymGC7FCucxlS6FfMli/E6+/5+ElONyfpmliEK4bo3j2UwQWnHRVagCcgd9EhlrwbCVM+ScU"
+	},
+	"npmrc": "registry=https://my.custom.registry/npm\n//my.custom.registry/npm:_authToken=${NPM_TOKEN}"
+}
